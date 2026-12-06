@@ -6,7 +6,7 @@
 
 My last $100 buys a $68 train ticket home and $32 of peonies for my mother, who spent twenty years insisting the bus fare was the present.
 
-The line names the exact spend — $68 train ticket home plus $32 of peonies, the last $100 to the dollar — and the why in the same breath, then closes on a turn: the mother spent twenty years insisting the bus fare was the present, which reframes the whole sentence after one read. One named person, one specific harm (twenty years of going without while pretending the cheap thing was the gift), plain words, nothing wasted.
+Every dollar is accounted for — $68 for the train home, $32 for peonies — and the reason is baked into the same sentence instead of explained after it. The ending turns the whole line around: for twenty years Mum pretended the cheap bus fare was the gift, going without so the money stretched. One person, one exact spend, one hard fact.
 
 ## Run it
 
